@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Space+Mono&display=swap');
+
+* { box-sizing: border-box; }
+
+.container {
+  padding: 2rem;
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888888;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 1.5rem 1.5rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.logo-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  border: 0.5px solid #eeeeee;
+  background: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+  }
+}
+
+.brand-name { font-size: 17px; font-weight: 500; margin: 0 0 2px; }
+.brand-domain { font-size: 12px; color: #888; font-family: 'Space Mono', monospace; }
+.brand-desc { font-size: 12px; color: #666; line-height: 1.5; margin: 0 1.5rem 1rem; }
+
+.tag-row { padding: 0 1.5rem 1rem; display: flex; gap: 6px; flex-wrap: wrap; }
+.tag {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: #f2f2f2;
+  color: #555555;
+  border: 0.5px solid #e5e5e5;
+}
+
+.divider { height: 0.5px; background: #eee; margin: 0 1.5rem; }
+
+.colors-section { padding: 1rem 1.5rem 1.5rem; }
+.colors-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aaaaaa;
+  margin-bottom: 0.6rem;
+}
+
+.color-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.color-chip { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.color-swatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 0.5px solid rgba(0,0,0,0.08);
+}
+.color-hex { font-size: 9px; font-family: 'Space Mono', monospace; color: #aaa; }
+
+.loading-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #888888;
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 0.5px solid #e0e0e0;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #60a5fa;
+  animation: pulse 1s infinite;
+}
+
+

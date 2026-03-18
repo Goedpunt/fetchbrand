@@ -1,0 +1,44 @@
+<div class="container">
+  <p class="page-title">Brand explorer</p>
+
+  <div *ngIf="loading" class="loading-pill"><span class="dot"></span> Fetching brands…</div>
+
+  <div *ngIf="!loading" class="grid">
+    <div *ngFor="let brand of brands" class="card">
+      <div class="card-header">
+        <div class="logo-wrap">
+          <img
+            [src]="brand.logos?.[0]?.formats?.[0]?.src || 'assets/placeholder.png'"
+            [alt]="brand.name"
+          />
+        </div>
+        <div class="brand-meta">
+          <h2 class="brand-name">{{ brand.name }}</h2>
+          <span class="brand-domain">{{ brand.domain }}</span>
+        </div>
+      </div>
+
+      <p class="brand-desc">{{ brand.description }}</p>
+
+      <div class="tag-row">
+        <span *ngFor="let tag of brand.tags" class="tag">{{ tag }}</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="colors-section">
+        <p class="colors-label">Brand colors</p>
+        <div class="color-row">
+          <div *ngFor="let color of brand.colors" class="color-chip">
+            <div
+              class="color-swatch"
+              [style.background]="getColor(color)"
+              [title]="color.type"
+            ></div>
+            <span class="color-hex">{{ getColorHex(color) }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
